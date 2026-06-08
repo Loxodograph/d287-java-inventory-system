@@ -39,4 +39,3 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
       ```<a th:href="@{/about}" class="btn btn-primary btn-sm mb-3">About</a>```
   - "src/main/java/com/example/demo/controllers/MainScreenControllerr.java"
     - Lines 56-60 - added @GetMapping("/about") to MainScreenController
-      

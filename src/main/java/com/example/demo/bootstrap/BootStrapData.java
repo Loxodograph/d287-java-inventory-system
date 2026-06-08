@@ -55,6 +55,40 @@ public class BootStrapData implements CommandLineRunner {
 
         System.out.println(thePart.getCompanyName());
         */
+        outsourcedPartRepository.deleteAll();
+        if(outsourcedPartRepository.count()==0) {
+            OutsourcedPart o = new OutsourcedPart();
+            o.setCompanyName("Intel");
+            o.setName("Processor");
+            o.setInv(5);
+            o.setPrice(250.0);
+            o.setId(100L);
+            outsourcedPartRepository.save(o);
+            o.setName("Keyboard");
+            o.setCompanyName("Razer");
+            o.setPrice(100.0);
+            o.setInv(10);
+            o.setId(101L);
+            outsourcedPartRepository.save(o);
+            o.setName("Webcam");
+            o.setCompanyName("Logitech");
+            o.setPrice(80.0);
+            o.setInv(15);
+            o.setId(102L);
+            outsourcedPartRepository.save(o);
+            o.setName("Mouse");
+            o.setCompanyName("Logitech");
+            o.setPrice(50.0);
+            o.setInv(20);
+            o.setId(103L);
+            outsourcedPartRepository.save(o);
+            o.setName("Headphones");
+            o.setCompanyName("Sennheiser");
+            o.setPrice(150.0);
+            o.setInv(25);
+            o.setId(104L);
+            outsourcedPartRepository.save(o);
+        }
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
         for(OutsourcedPart part:outsourcedParts){
             System.out.println(part.getName()+" "+part.getCompanyName());
