@@ -79,3 +79,34 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
           productRepository.save(gamingDesktop);
           productRepository.save(gamingLaptop);
           productRepository.save(tablet);
+      
+## Task F
+### Add a "Buy Now" button to your product list
+
+- "src/main/resources/templates/mainscreen.html"
+  - Line 89
+    - ```<a th:href="@{/buyNow(productID=${tempProduct.id})}" class="btn btn-primary btn-sm mb-3">Buy Now</a>```
+    - Added buy now button that links to buyNow function in addProductController
+- "src/main/java/com/example/demo/controllers/AddProductController.java"
+  - Line 179-194
+  - ```
+    @GetMapping("/buyNow")
+    public String buyNow(@RequestParam("productID") int theID, Model theModel){
+        ProductService productService = context.getBean(ProductServiceImpl.class);
+
+        Product product = productService.findById(theID);
+
+        int inventory = product.getInv();
+
+        if (inventory == 0) {
+            return "failure";
+        } else {
+            product.setInv(inventory - 1);
+            productService.save(product);
+            return "success";
+        }
+    }
+    ```
+- "src/main/resources/templates/success.html"
+- "src/main/resources/templates/failure.html"
+  - created these two html files to redirect after successful/unsucessful operation of Buy Now button.
