@@ -58,45 +58,49 @@ public class BootStrapData implements CommandLineRunner {
 //        outsourcedPartRepository.deleteAll();
         if (outsourcedPartRepository.count() == 0) {
             // part 1
-            OutsourcedPart o = new OutsourcedPart();
-            o.setCompanyName("Intel");
-            o.setName("Core Ultra 200S Plus");
-            o.setInv(50);
-            o.setPrice(300.0);
-            o.setId(100L);
-            outsourcedPartRepository.save(o);
+            OutsourcedPart part1 = new OutsourcedPart();
+            part1.setCompanyName("Intel");
+            part1.setName("Core Ultra 200S Plus");
+            part1.setInv(50);
+            part1.setPrice(300.0);
+            part1.setId(100L);
+            outsourcedPartRepository.save(part1);
 
             // part 2
-            o.setCompanyName("Logitech");
-            o.setName("MX Keys S");
-            o.setInv(25);
-            o.setPrice(119.99);
-            o.setId(101L);
-            outsourcedPartRepository.save(o);
+            OutsourcedPart part2 = new OutsourcedPart();
+            part2.setCompanyName("Logitech");
+            part2.setName("MX Keys S");
+            part2.setInv(25);
+            part2.setPrice(119.99);
+            part2.setId(101L);
+            outsourcedPartRepository.save(part2);
 
             // part 3
-            o.setCompanyName("Fractal Design");
-            o.setName("Mid-Tower Case");
-            o.setInv(9);
-            o.setPrice(165.0);
-            o.setId(102L);
-            outsourcedPartRepository.save(o);
+            OutsourcedPart part3 = new OutsourcedPart();
+            part3.setCompanyName("Fractal Design");
+            part3.setName("Mid-Tower Case");
+            part3.setInv(9);
+            part3.setPrice(165.0);
+            part3.setId(102L);
+            outsourcedPartRepository.save(part3);
 
             // part 4
-            o.setCompanyName("Corsair");
-            o.setName("RM850x 850W Power Supply");
-            o.setInv(5);
-            o.setPrice(130.0);
-            o.setId(103L);
-            outsourcedPartRepository.save(o);
+            OutsourcedPart part4 = new OutsourcedPart();
+            part4.setCompanyName("Corsair");
+            part4.setName("RM850x 850W Power Supply");
+            part4.setInv(5);
+            part4.setPrice(130.0);
+            part4.setId(103L);
+            outsourcedPartRepository.save(part4);
 
             // part 5
-            o.setCompanyName("Samsung");
-            o.setName("S30GD Monitor");
-            o.setInv(12);
-            o.setPrice(90.0);
-            o.setId(104L);
-            outsourcedPartRepository.save(o);
+            OutsourcedPart part5 = new OutsourcedPart();
+            part5.setCompanyName("Samsung");
+            part5.setName("S30GD Monitor");
+            part5.setInv(12);
+            part5.setPrice(90.0);
+            part5.setId(104L);
+            outsourcedPartRepository.save(part5);
         }
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
         for(OutsourcedPart part:outsourcedParts){
