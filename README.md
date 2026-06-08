@@ -30,3 +30,13 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
 - Change the shop name on the main screen of the HTML template.
   - "src/main/resources/templates/mainscreen.html"
   - Line number 19 - changed "Shop" to "Recording Studio Shop"
+
+#Task D
+- add a button or link labeled "About" on the main screen template
+  - "src/main/resources/templates/about.html" – File created
+  - "src/main/resources/templates/mainscreen.html"
+    - Line 20 - added button to mainscreen linking to about.html
+      ```<a th:href="@{/about}" class="btn btn-primary btn-sm mb-3">About</a>```
+  - "src/main/java/com/example/demo/controllers/MainScreenControllerr.java"
+    - Lines 56-60 - added @GetMapping("/about") to MainScreenController
+      
