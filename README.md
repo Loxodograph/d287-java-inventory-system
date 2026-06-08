@@ -30,6 +30,10 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
 - Change the shop name on the main screen of the HTML template.
   - "src/main/resources/templates/mainscreen.html"
   - Line number 19 - changed "Shop" to "Recording Studio Shop"
+- Revised in a later commit:
+  - Line 14 - changed "My Bicycle Shop" to "Computer Supply Store"
+  - Line 19 - changed "Recording Studio Shop" to "Computer Supply Store"
+
 
 #Task D
 - add a button or link labeled "About" on the main screen template
