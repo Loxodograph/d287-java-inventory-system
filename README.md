@@ -28,9 +28,28 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
 # Tasks
 ## Task C
 ### Change the shop name on the main screen of the HTML template
-- Line 14
-  - Title tag - updated from My Bicycle Shop to new title for new shop 
-  - ```<title>Quantum Core Systems — Hardware & Design</title>```
-- Line 19
-  - h1 tag - updated Shop to Quantum Core Systems
-  - ```<h1>Quantum Core Systems — Hardware & Design</h1>```
+- src/main/resources/templates/mainscreen.html
+  - Line 14
+    - Title tag - updated from My Bicycle Shop to new title for new shop 
+    - ```<title>Quantum Core Systems — Hardware & Design</title>```
+  - Line 19
+    - h1 tag - updated Shop to Quantum Core Systems
+    - ```<h1>Quantum Core Systems — Hardware & Design</h1>```
+
+## Task D
+### Using Thymeleaf, add a button or link labeled "About" on the main screen
+- "src/main/resources/templates/mainscreen.html"
+  - Line 20 - Added buttton to about page
+    - ```<a th:href="@{/about}" class="btn btn-primary btn-sm mb-3">About</a>```
+
+
+- "src/main/resources/templates/about.html"
+  - Create the whole about.html page
+
+
+- "src/main/java/com/example/demo/controllers/MainScreenControllerr.java"
+  - Line 55-58 create getmapping to redirect to about page
+  - ```@GetMapping("/about")
+    public String aboutPage() {
+        return "about";
+    }

@@ -17,8 +17,10 @@
 
 <div class="container">
     <h1>Quantum Core Systems — Hardware & Design</h1>
+    <a th:href="@{/about}" class="btn btn-primary btn-sm mb-3">About</a>
     <hr>
     <h2>Parts</h2>
+
     <form th:action="@{/mainscreen}">
         Filter: <input type="text" name="partkeyword" id="partkeyword" size="50" th:value="${partkeyword}" required />
         &nbsp;
@@ -29,6 +31,7 @@
     <br><br>
     <a th:href="@{/showFormAddInPart}" class="btn btn-primary btn-sm mb-3">Add Inhouse Part</a>
     <a th:href="@{/showFormAddOutPart}" class="btn btn-primary btn-sm mb-3">Add Outsourced Part</a>
+
     <table class="table table-bordered table-striped">
         <thead class="thead-dark">
         <tr>
