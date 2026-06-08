@@ -53,3 +53,29 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
     public String aboutPage() {
         return "about";
     }
+
+## Task E
+### Write Java code to generate sample inventory for the web application
+
+- "src/main/java/com/example/demo/bootstrap/BootStrapData.java"
+  - Lines 58-120
+    - ```OutsourcedPart o = new OutsourcedPart();
+            o.setCompanyName("Intel");
+            o.setName("Core Ultra 200S Plus");
+            o.setInv(50);
+            o.setPrice(300.0);
+            o.setId(100L);
+            outsourcedPartRepository.save(o);
+      ```
+    - Repeated above for 5 different parts
+    - ```Product desktop = new Product("desktop", 500.0, 10);
+          Product laptop = new Product("laptop", 350.0, 18);
+          Product gamingDesktop = new Product("gaming desktop", 650.0, 8);
+          Product gamingLaptop = new Product("gaming laptop", 550.0, 10);
+          Product tablet = new Product("tablet", 200.0, 25);
+
+          productRepository.save(desktop);
+          productRepository.save(laptop);
+          productRepository.save(gamingDesktop);
+          productRepository.save(gamingLaptop);
+          productRepository.save(tablet);
