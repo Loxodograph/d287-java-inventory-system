@@ -110,3 +110,32 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
 - "src/main/resources/templates/success.html"
 - "src/main/resources/templates/failure.html"
   - created these two html files to redirect after successful/unsucessful operation of Buy Now button.
+
+## Task G
+### Modify the code to track maximum and minimum part inventory 
+
+
+- "src/main/resources/templates/mainscreen.html"
+  - Lines 41 & 42 added 2 new columns to table
+  - Lines 51 & 52 added minInv and maxInv info to columns
+
+
+- "src/main/java/com/example/demo/domain/Part.java"
+  - Lines 31 - 34
+    - added minInv and maxInv variables to Part class
+  - Lines 90 - 104
+    - added getters and setters for minInv and maxInv to Part Class
+ 
+
+- "src/main/java/com/example/demo/bootstrap/BootStrapData.java"
+  - Lines (67 & 68), (78, 79), (89, 90), (100, 101), (111, 112)
+    - added setMinInv and setMaxInv data to created outsourcedPart objects.
+
+
+- "src/main/resources/templates/InhousePartForm.html" & "src/main/resources/templates/OutsourcedPartForm.html"
+  - between lines 18 - 31 in both files - Added labels to input fields to make it easier to understand
+  - between lines 24 - 29 added an input field for min and max inventory.
+
+
+- "src/main/resources/application.properties"
+  - Line 6 - created new database file name with my username, the course number, and my studentId

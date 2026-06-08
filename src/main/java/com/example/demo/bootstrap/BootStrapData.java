@@ -64,6 +64,8 @@ public class BootStrapData implements CommandLineRunner {
             part1.setInv(50);
             part1.setPrice(300.0);
             part1.setId(100L);
+            part1.setMinInv(1);
+            part1.setMaxInv(50);
             outsourcedPartRepository.save(part1);
 
             // part 2
@@ -73,6 +75,8 @@ public class BootStrapData implements CommandLineRunner {
             part2.setInv(25);
             part2.setPrice(119.99);
             part2.setId(101L);
+            part2.setMinInv(1);
+            part2.setMaxInv(50);
             outsourcedPartRepository.save(part2);
 
             // part 3
@@ -82,6 +86,8 @@ public class BootStrapData implements CommandLineRunner {
             part3.setInv(9);
             part3.setPrice(165.0);
             part3.setId(102L);
+            part3.setMinInv(1);
+            part3.setMaxInv(50);
             outsourcedPartRepository.save(part3);
 
             // part 4
@@ -91,6 +97,8 @@ public class BootStrapData implements CommandLineRunner {
             part4.setInv(5);
             part4.setPrice(130.0);
             part4.setId(103L);
+            part4.setMinInv(1);
+            part4.setMaxInv(50);
             outsourcedPartRepository.save(part4);
 
             // part 5
@@ -100,6 +108,8 @@ public class BootStrapData implements CommandLineRunner {
             part5.setInv(12);
             part5.setPrice(90.0);
             part5.setId(104L);
+            part5.setMinInv(1);
+            part5.setMaxInv(50);
             outsourcedPartRepository.save(part5);
         }
         List<OutsourcedPart> outsourcedParts=(List<OutsourcedPart>) outsourcedPartRepository.findAll();
