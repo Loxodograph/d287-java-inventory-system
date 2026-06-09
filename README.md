@@ -139,3 +139,30 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
 
 - "src/main/resources/application.properties"
   - Line 6 - created new database file name with my username, the course number, and my studentId
+
+## Task H
+### Create a validator or validators that contain errors messages
+
+- "src/main/java/com/example/demo/validators/InventoryPartsValidator.java"
+- "src/main/java/com/example/demo/validators/ValidInventory.java"
+  - Files created, all code in files added.
+
+- "src/main/java/com/example/demo/domain/Part.java"
+  - Line 23
+    - "@ValidInventory" added to code to associate inventory validator with Part class
+
+- "src/main/resources/templates/OutsourcedPartForm.html"
+  - Line 33 - 39
+- "src/main/resources/templates/InhousePartForm.html"
+  - Line 31 - 37
+  - For Both Files - following code was added
+    
+    ```
+    <div th:if="${#fields.hasAnyErrors()}">
+    <ul>
+        <li th:each="err : ${#fields.allErrors()}" th:text="${err}">
+
+        </li>
+    </ul>
+    </div>
+```
