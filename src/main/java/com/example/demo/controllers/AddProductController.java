@@ -31,6 +31,8 @@ public class AddProductController {
     private List<Part> theParts;
     private static Product product1;
     private Product product;
+    @Autowired
+    private ProductServiceImpl productServiceImpl;
 
     @GetMapping("/showFormAddProduct")
     public String showFormAddPart(Model theModel) {
@@ -172,5 +174,25 @@ public class AddProductController {
         }
         theModel.addAttribute("availparts",availParts);
         return "productForm";
+    }
+
+    @GetMapping("/buyNow")
+    public String buyNow(@RequestParam("productID") int theID, Model theModel){
+        //initialize productService
+        ProductService productService = context.getBean(ProductServiceImpl.class);
+        // create product using productID
+        Product product = productService.findById(theID);
+        // gather inventory amount of product
+        int inventory = product.getInv();
+
+        if (inventory == 0) {
+            // not enough inventory to sell
+            return "failure";
+        } else {
+            //inventory decrement by 1, save to db
+            product.setInv(inventory - 1);
+            productService.save(product);
+            return "success";
+        }
     }
 }
