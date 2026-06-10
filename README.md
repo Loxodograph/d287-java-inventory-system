@@ -166,3 +166,19 @@ Take this opportunity to create or add to a simple resume portfolio to highlight
     </ul>
     </div>
 ```
+```
+## Task I
+### Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+
+- "src/test/java/com/example/demo/domain/PartTest.java"
+  - added setMinInv()/getMinInv() and setMaxInv()/getMaxInv() tests following this general format:
+  - ```java 
+    @Test
+    void setMinInv() {
+      int minInv = 5;
+      partIn.setMinInv(minInv);
+      assertEquals(minInv,partIn.getMinInv());
+      partOut.setMinInv(minInv);
+      assertEquals(minInv,partOut.getMinInv());
+    }
+```
